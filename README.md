@@ -1,5 +1,7 @@
 # SDSU Smart Parking Dashboard
 
+> **Retired.** This smart-parking frontend is preserved as a prototype. The linked demo displays simulated occupancy. The companion backend remains available as a separate repository.
+
 A React dashboard prototype for viewing parking availability, occupancy history, and admin screens. The hosted frontend simulates occupancy updates and shows sample events.
 
 [Open the dashboard demo](https://sdsu-parking.vercel.app/) · [Companion FastAPI server](https://github.com/Thapamanish/sdsu-parking-server)
